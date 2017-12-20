@@ -1,38 +1,20 @@
 ## General
-<<<<<<< HEAD
-    App
-      NavBar
-      MainPage (all other components rendered here)
-      Footer
+  App
+    NavBar
+    MainPage (all other components rendered here)
+    Footer
 
 ## Home / Event Index
-    SearchFormContainer
-        SearchForm
-    EventIndexContainer
-        EventIndex
-            EventIndexItem
-                EventBookmarkButton
-    CategoriesIndexContainer
-        CategoriesIndex
-            CategoriesIndexItem
+     SearchFormContainer
+         SearchForm
+     EventIndexContainer
+         EventIndex
+             EventIndexItem
+                 EventBookmarkButton
+     CategoriesIndexContainer
+         CategoriesIndex
+             CategoriesIndexItem
 
-=======
-* App
-*   NavBar
-*   MainPage (all other components rendered here)
-*   Footer
-
-## Home / Event Index
-   *  SearchFormContainer
-*         SearchForm
-*     EventIndexContainer
-*         EventIndex
-*             EventIndexItem
-*                 EventBookmarkButton
-*     CategoriesIndexContainer
-*         CategoriesIndex
-*             CategoriesIndexItem
->>>>>>> 8941600c672fe4dd1ec27d5efa0c470682212002
 [[/images/home_event_index.png]]
 
 ## Event Show Page
@@ -43,6 +25,12 @@
                 EventRegistrationModalForm
 
 [[/images/event_show.png]]
+
+## Event Registration Modal
+    EventRegistrationContainer
+        EventRegistrationForm
+
+[[/event_registration_modal.png]]
 
 ## New Event Page
     NewEventFormContainer
@@ -80,7 +68,7 @@
     CategoryShowContainer
       CategoryShow
         CategoryShowItem
-        
+
 [[/images/categories_show.png]]
 
 ## Saved Event Page
