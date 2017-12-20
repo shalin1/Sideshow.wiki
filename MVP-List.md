@@ -39,6 +39,7 @@
 * 7.5 Collection views
 * bonus: Collection social sharing
 
+# * 8.1 Bonus Features
 * bonus: Google Maps integration
 * bonus: Animated UX transitions
 * bonus: Search
