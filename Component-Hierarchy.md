@@ -5,15 +5,15 @@ App
   Footer
 
 ## Home / Event Index
-SearchFormContainer
-    SearchForm
-EventIndexContainer
-    EventIndex
-        EventIndexItem
-            EventBookmarkButton
-CategoriesIndexContainer
-    CategoriesIndex
-        CategoriesIndexItem
+    SearchFormContainer
+        SearchForm
+    EventIndexContainer
+        EventIndex
+            EventIndexItem
+                EventBookmarkButton
+    CategoriesIndexContainer
+        CategoriesIndex
+            CategoriesIndexItem
 [[/images/home_event_index.png]]
 
 ## EventShowContainer
