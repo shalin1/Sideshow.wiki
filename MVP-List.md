@@ -43,4 +43,4 @@
 * bonus: Google Maps integration
 * bonus: Animated UX transitions
 * bonus: Search
-* buper-Bonus: Stripe integration
+* super-bonus: Stripe integration
