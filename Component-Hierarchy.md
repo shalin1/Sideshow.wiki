@@ -30,7 +30,7 @@
     EventRegistrationContainer
         EventRegistrationForm
 
-[[/event_registration_modal.png]]
+[[/images/event_registration_modal.png]]
 
 ## New Event Page
     NewEventFormContainer
