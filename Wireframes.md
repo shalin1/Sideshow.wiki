@@ -1,1 +1,1 @@
-Hello World
+See drafts inline at [component hierarchy page](https://github.com/shalin1/sideshow/wiki/Component-Hierarchy)
