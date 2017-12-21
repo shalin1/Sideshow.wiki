@@ -53,7 +53,7 @@
                 NewSessionFormContainer
                   NewSessionForm
 
-[[/images/session_model_entry.png]]
+[[/images/session_modal_entry.png]]
 [[/images/sign_in.png]]
 [[/images/sign_up.png]]
 
