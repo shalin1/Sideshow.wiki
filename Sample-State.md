@@ -126,8 +126,8 @@ We thank Steven Kruger and the Medieval Studies Certificate Program for their su
     }
   },
   ui: {
-    loading: true,
-    loginModal: true
+    loading: false,
+    loginModal: false
   },
   errors: {
     login: ["Incorrect password"],

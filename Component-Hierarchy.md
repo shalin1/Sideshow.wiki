@@ -43,7 +43,7 @@
 [[/images/event_create.png]]
 
 ## Auth
-    (takes place in modal)
+    (takes place in fullscreen modal -- see eventbrite site for functionality, it's nice)
         EmailFormContainer
             EmailForm
             (if new user)
@@ -71,14 +71,16 @@
 
 [[/images/categories_show.png]]
 
-## Saved Event Page
+## User Show
+
     SavedEventsContainer
       SavedEvents
         SavedEvent
-
-## Your Events Page
+    YourTicketsContainer
+      YourTicketsIndex
+        YourTicket
     YourEventsContainer
-      YourEvents
+      YourEventsIndex
         YourEvent
 
 [[/images/saved_events.png]]

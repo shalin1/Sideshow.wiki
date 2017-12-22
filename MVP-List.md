@@ -1,12 +1,12 @@
 ## 1. New account creation, login, and guest/demo login
 * 1.1. Adequate styling
 * 1.2. Smooth, bug-free log-in experience
-* bonus: animation for demo fill
+* bonus: animation for demo login
 
 ## * 2. A production README
 * 2.1. Screenshots
 * 2.2. Code Snippets
-* bonus: ux gifs site tour video
+* bonus: ux gifs
 
 ## * 3. Hosting on Heroku
 * bonus: domain name
@@ -21,7 +21,7 @@
 ## * 5.1. Registration / Tickets
 * 5.2. Adequate styling
 * 5.3 Smooth, bug-free check-out process
-* 5.4 Ticket purchaser panel
+* 5.4 Ticket purchase UX
 * bonus: Email tickets with event info
 * bonus: Email tickets with qr code and map
 * super bonus: Event creator panel with sales reports
@@ -36,7 +36,7 @@
 * 7.2 Adequate styling
 * 7.3 Smooth, bug-free navigation
 * 7.4 Adequate and appropriate seeds to demonstrate the feature
-* 7.5 Collection views
+* 7.5 Saved Event view
 * bonus: Collection social sharing
 
 ## * 8.1 Bonus Features
