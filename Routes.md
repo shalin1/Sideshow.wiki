@@ -1,5 +1,5 @@
 ## Frontend Routes
-
+```
 / - event feed, collection feed, homepage
 
 /events/new - create an event
@@ -14,9 +14,9 @@
 /you/created - show created events
 
 // want to talk with my PM re:login design before starting work over break-- if modal, probably don't need frontend URLs for login
-
+```
 ## Backend Routes / API Endpoints
-
+```
 users
 POST /api/users - sign up
 PATCH /api/users - edit profile
@@ -45,3 +45,4 @@ GET /api/categories - category index
 GET /api/category/:id - show category
 
 // not clear if index method is needed since it's part of home.  no editing categories directly.
+```
