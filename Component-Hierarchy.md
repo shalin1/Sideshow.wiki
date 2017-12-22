@@ -71,7 +71,7 @@
 
 [[/images/categories_show.png]]
 
-## User Show
+## User Show 
 
     SavedEventsContainer
       SavedEvents
@@ -82,5 +82,7 @@
     YourEventsContainer
       YourEventsIndex
         YourEvent
+
+// TODO: update render for this page
 
 [[/images/saved_events.png]]
