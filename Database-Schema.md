@@ -31,6 +31,7 @@
 |'venue_name'            |string        |not null                      |
 |'venue_address'         |string        |not null                      |
 |`ticket_price`          |decimal       |not null                      |
+|`tickets_available`     |integer       |not null                      |
 |`created_at`            |datetime      |not null                      |
 |`updated_at`            |datetime      |not null                      |  
 

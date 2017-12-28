@@ -5,20 +5,24 @@
       49: {
         id: 49,
         venue_id: 45,
-        event_owner_id: 838,
+        organizer_id: 838,
         title: "Paradigms and Personae in the Medieval World: A Symposium in Honor of Elizabeth A. R. Brown",
 
         // note that these are formatted output from date:toLocaleString()
-        // mvp events will all take place in new york city
-        // all times served EST.
 
-        event_category_ids: [15]
+        event_category_memberships: [15]
         event_start: ["03/16/2018, 08:00:00 PM"]
         event_end: ["03/16/2018, 10:00:00 PM"]
+        // mvp events will all take place in new york city
+        // all times served EST.
         description: "
 Peggy Brown's distinguished scholarly career has been dedicated to combating inherited paradigms ("feudalism") and pursuing personae (Philippe le Bel). Join us in celebrating her scholarship at a one-day conference on March 16, 2018, at the Graduate Center. Additional information including complete program will be available soon.
 We thank Steven Kruger and the Medieval Studies Certificate Program for their support, as well as the French and History Departments, and the Advanced Research Collaborative of the CUNY Graduate Center.",
-        hero-image: "billets-paradigms-and-personae-363030519.png"
+        hero_image: "billets-paradigms-and-personae-363030519.png",
+        venue_name: "KGB Bar",
+        venue_address: "85 E 4th St, New York, NY 10003"
+        ticket_price: 19.50
+        tickets_available: 200
       }
     }
     users: {
@@ -27,9 +31,8 @@ We thank Steven Kruger and the Medieval Studies Certificate Program for their su
         email: 'jessica.heyman@gmail.com',
         first_name: Jessica,
         last_name: Heyman,
-        zip_code: 11011,
         emails_opt_in: true
-        avatar_img: 'selfie_343dIANSSo.jpg',
+        profile_photo:'http://s3.amazonaws.com/SIDESHOW/something/images/000/000/607/sennacy.jpg?1459267299',
         bookmarked_event_ids: [3,13,72,20],
         ticket_ids: [93948,94888,10933],
         owned_event_ids: [49, 848]
@@ -40,9 +43,8 @@ We thank Steven Kruger and the Medieval Studies Certificate Program for their su
         email: 'maxwell.scupham@gmail.com',
         first_name: Maxwell,
         last_name: Scupham,
-        zip_code: 11385,
         emails_opt_in: true
-        avatag_img: 'max_scupham_headshot_4932842rrr3.png'
+        profile_photo: 'http://s3.amazonaws.com/SIDESHOW/something/images/000/000/607/max.jpg?1459267299'
         bookmarked_event_ids: [3,13,72,20],
         ticket_ids: [3998],
         owned_event_ids: []
@@ -54,43 +56,9 @@ We thank Steven Kruger and the Medieval Studies Certificate Program for their su
         id: 93948,
         event_id: 49,
         ticket_holder_id: 72
-        ticket_product_id: 92
       },
     },
-    ticket_products: {
 
-    // should this just be nested under events?
-    // all ticket products belong to only one event.
-
-      92: {
-         id: 92,
-         name: "Staff",
-         price: 0
-         max_available: nil
-         // is there a better way to indicate no limit on this ticket type?
-         sales_end: "04/11/2018, 10:00:00 PM"
-         live: false
-         // this is used to make tickets invisible.
-         // event owners can manually assign these tickets to arbitrary emails in backend
-      },
-      93: {
-         id: 93,
-         name: "General Admission",
-         price: 20
-         max_available: 72,
-         sales_end: "04/11/2018, 10:00:00 PM"
-         promo_code: nil
-         live: true
-      },
-      98: {
-         id: 98,
-         name: "VIP Admission",
-         price: 25
-         max_available: 147,
-         sales_end: "04/11/2018, 10:00:00 PM"
-         live: true
-       }
-    },
     venues: {
       45: {
         id: 45,
@@ -106,7 +74,7 @@ We thank Steven Kruger and the Medieval Studies Certificate Program for their su
     },
     categories: {
       id: 3,
-      category_name: 'music',
+      name: 'music',
       event_ids: [4,5,6,7,22,19,44]
     },
     bookmarks: {
