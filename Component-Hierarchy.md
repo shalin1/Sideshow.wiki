@@ -20,7 +20,6 @@
 ## Event Show Page
     EventShowContainer
         EventShow
-            (via register button...)
             EventRegistrationModalFormContainer
                 EventRegistrationModalForm
 
@@ -46,10 +45,10 @@
     (takes place in fullscreen modal -- see eventbrite site for functionality, it's nice)
         EmailFormContainer
             EmailForm
-            (if new user)
+                (if new user)
                 NewUserFormContainer
                   NewUserForm
-            (if returning user)
+                (if returning user)
                 NewSessionFormContainer
                   NewSessionForm
 
@@ -71,7 +70,7 @@
 
 [[/images/categories_show.png]]
 
-## User Show 
+## User Show
 
     SavedEventsContainer
       SavedEvents
@@ -82,7 +81,5 @@
     YourEventsContainer
       YourEventsIndex
         YourEvent
-
-// TODO: update render for this page
 
 [[/images/saved_events.png]]
