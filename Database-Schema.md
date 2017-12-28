@@ -13,6 +13,9 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+* add index on username
+* has_many tickets
+* has_many bookmarks
 
 ## `events`
 |column name             |data type     |details                       |
@@ -21,7 +24,6 @@
 |`venue_id`              |integer       |not null, indexed, foreign key|
 |`organizer_id`          |integer       |not null, indexed, foreign key|
 |`title`                 |string        |not null                      |
-|`event_category_ids`    |array         |not null                      |
 |`event_start`           |datetime      |not null                      |
 |`event_end`             |datetime      |not null                      |
 |`description`           |string        |not null                      |
@@ -31,6 +33,10 @@
 |`ticket_price`          |decimal       |not null                      |
 |`created_at`            |datetime      |not null                      |
 |`updated_at`            |datetime      |not null                      |  
+
+* has_many tickets
+* has_many bookmarks
+* has_many event_categories
 
 ## `tickets`
 |column name             |data type     |details                       |

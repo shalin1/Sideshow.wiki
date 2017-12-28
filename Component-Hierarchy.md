@@ -15,21 +15,17 @@
          CategoriesIndex
              CategoriesIndexItem
 
-[[/images/home_event_index.png]]
-
 ## Event Show Page
     EventShowContainer
         EventShow
             EventRegistrationModalFormContainer
                 EventRegistrationModalForm
 
-[[/images/event_show.png]]
 
 ## Event Registration Modal
     EventRegistrationContainer
         EventRegistrationForm
 
-[[/images/event_registration_modal.png]]
 
 ## New Event Page
     NewEventFormContainer
@@ -38,8 +34,6 @@
 ## Edit Event Page
     PatchEventFormContainer
         PatchEventForm
-
-[[/images/event_create.png]]
 
 ## Auth
     (takes place in fullscreen modal -- see eventbrite site for functionality, it's nice)
@@ -52,26 +46,18 @@
                 NewSessionFormContainer
                   NewSessionForm
 
-[[/images/session_modal_entry.png]]
-[[/images/sign_in.png]]
-[[/images/sign_up.png]]
-
 ## Categories Index
     CategoriesIndexContainer
       CategoriesIndex
         CategoriesIndexItem
-
-[[/images/categories_index.png]]
 
 ## Category Show
     CategoryShowContainer
       CategoryShow
         CategoryShowItem
 
-[[/images/categories_show.png]]
 
 ## User Show
-
     SavedEventsContainer
       SavedEvents
         SavedEvent
@@ -81,5 +67,3 @@
     YourEventsContainer
       YourEventsIndex
         YourEvent
-
-[[/images/saved_events.png]]
