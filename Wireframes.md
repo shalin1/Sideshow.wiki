@@ -17,6 +17,7 @@
 
 ## Categories Index
 [[/images/categories_index.png]]
+(note that this is at bottom of home page)
 
 ## Category Show
 [[/images/categories_show.png]]
